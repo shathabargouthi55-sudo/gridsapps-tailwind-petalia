@@ -5,7 +5,7 @@ export default defineConfig({
     plugins: [tailwindcss()],
     build: {
         rolldownOptions: {
-            input: ['index.html', 'dashboard.html'],
+            input: ['index.html', 'dashboard.html', 'login.html', 'register.html'],
         },
     },
 })

@@ -31,11 +31,30 @@
                     business with Petalia.
                 </p>
 
-                <a href="#products"
-                   class="inline-block bg-[#55704B]
-                          text-white px-8 py-3 rounded-lg">
-                    Explore Products
-                </a>
+                <div class="flex flex-wrap items-center gap-3">
+                    <a href="#products"
+                       class="rounded-lg bg-[#55704B] px-8 py-3 text-white hover:bg-[#30452C]
+                              focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#30452C]">
+                        Explore Products
+                    </a>
+                    <nav aria-label="Account" class="flex flex-wrap items-center gap-3">
+                        <a href="./login.html" data-signed-out
+                           class="rounded-lg px-4 py-3 font-medium text-[#30452C] hover:underline
+                                  focus-visible:outline-2 focus-visible:outline-offset-2">
+                            Login
+                        </a>
+                        <a href="./register.html" data-signed-out
+                           class="rounded-lg border border-[#55704B] px-4 py-3 font-medium text-[#30452C]
+                                  hover:bg-[#55704B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2">
+                            Get Started
+                        </a>
+                        <a href="./dashboard.html" data-signed-in hidden
+                           class="rounded-lg border border-[#55704B] px-4 py-3 font-medium text-[#30452C]
+                                  hover:bg-[#55704B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2">
+                            Dashboard
+                        </a>
+                    </nav>
+                </div>
             </div>
 
       <div>
@@ -179,5 +198,6 @@
     </main>
 
     <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/auth.js"></script>
 </body>
 </html>
